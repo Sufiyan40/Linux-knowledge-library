@@ -9,7 +9,7 @@ Linux follows a layered architecture in which the kernel acts as the core compon
 
 ## 2. Linux Architecture Diagram
 
-![Linux Architecture](images/linux-architecture.png)
+![Linux Architecture](../images/linux-architecture.png)
 
 ### Basic Layers of Linux Architecture
 
