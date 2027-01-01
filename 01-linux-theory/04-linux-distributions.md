@@ -263,21 +263,4 @@ VERSION="24.04 LTS"
 ID=ubuntu
 ```
 
-## 8. Quick Revision Questions
 
-1. What is a Linux distribution?
-2. What is the difference between Linux kernel and Linux distribution?
-3. Which distribution is based on Debian?
-4. Which distribution is mainly designed for penetration testing?
-5. What is RHEL?
-6. What is the difference between Fedora and RHEL?
-7. What is the difference between APT and DNF?
-8. Which command displays Linux distribution information?
-
-## 9. References
-
-- Debian Documentation: https://www.debian.org/doc/
-- Red Hat Documentation: https://docs.redhat.com/
-- Ubuntu Documentation: https://documentation.ubuntu.com/
-- Fedora Documentation: https://docs.fedoraproject.org/
-- Kali Linux Documentation: https://www.kali.org/docs/
